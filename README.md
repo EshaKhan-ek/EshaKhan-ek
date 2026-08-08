@@ -10,8 +10,7 @@
 
 BS Cybersecurity, COMSATS University Islamabad. I spend most of my time on the
 defensive side — triaging SIEM alerts, taking malware apart to see how it
-works, and reconstructing what happened on a disk after the fact. Outside of
-that I'm building PalmNex, a palm-vein biometric payment system, as CTO.
+works, and reconstructing what happened on a disk after the fact.
 
 ```
 [itsolera]     wazuh + suricata + pfsense + sysmon, correlated in one lab
@@ -29,13 +28,6 @@ that I'm building PalmNex, a palm-vein biometric payment system, as CTO.
 **build** — Python, Docker, Kubernetes, LaTeX
 
 `MITRE ATT&CK` &nbsp;`NIST SP 800-61`
-
-<br>
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=EshaKhan-ek&show_icons=true&theme=default&hide_border=true&hide_title=true&text_color=333&icon_color=6E7681&title_color=333" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EshaKhan-ek&layout=compact&hide_border=true&text_color=333&title_color=333&langs_count=6" height="150"/>
-</div>
 
 <br>
 
