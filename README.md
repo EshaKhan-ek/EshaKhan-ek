@@ -33,8 +33,8 @@ that I'm building PalmNex, a palm-vein biometric payment system, as CTO.
 <br>
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=default&hide_border=true&hide_title=true&text_color=333&icon_color=6E7681&title_color=333" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&text_color=333&title_color=333&langs_count=6" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api?username=EshaKhan-ek&show_icons=true&theme=default&hide_border=true&hide_title=true&text_color=333&icon_color=6E7681&title_color=333" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EshaKhan-ek&layout=compact&hide_border=true&text_color=333&title_color=333&langs_count=6" height="150"/>
 </div>
 
 <br>
