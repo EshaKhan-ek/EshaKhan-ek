@@ -1,90 +1,46 @@
+<div align="center">
+
 # Esha Khan
 
-SOC Analyst · Malware Reverse Engineering · Digital Forensics & Incident Response
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=6E7681&center=true&vCenter=true&width=560&lines=SOC+Analyst+%E2%80%94+Malware+Analysis+%E2%80%94+DFIR;currently%3A+quantum-classical+intrusion+detection" alt="typing" />
 
-Islamabad, Pakistan · [LinkedIn](https://www.linkedin.com/in/eshaakhan) · eshakhan2870@gmail.com
+</div>
 
----
+<br>
 
-> 969 registry and filesystem changes in the first 60 seconds. That's how
-> long a Zbot dropper needs before you've even finished reading the alert.
-> This profile is what I've learned chasing numbers like that back to a
-> root cause.
-
----
-
-## Status
+BS Cybersecurity, COMSATS University Islamabad. I spend most of my time on the
+defensive side — triaging SIEM alerts, taking malware apart to see how it
+works, and reconstructing what happened on a disk after the fact. Outside of
+that I'm building PalmNex, a palm-vein biometric payment system, as CTO.
 
 ```
-role        SOC Analyst Intern, ITSOLERA PVT LTD
-research    Hybrid quantum-classical neural networks for intrusion
-            detection, Horizon Tech Services / NSTP
-education   BS Cybersecurity, COMSATS University Islamabad
-seeking     SOC Analyst · DFIR · Malware Analysis roles
+[itsolera]     wazuh + suricata + pfsense + sysmon, correlated in one lab
+[itsolera]     zeus + wannacry: static/dynamic teardown, full NIST IR cycle
+[nec]          disk & memory forensics — autopsy, volatility, chain of custody
+[nstp]         hybrid quantum-classical neural net for intrusion detection
+[fyp]          same idea, deeper — CICIDS2017 / CIC-DDoS2019, in progress
+[palmnex]      cto — nir palm-vein auth, cashless campus payments
 ```
 
----
+<br>
 
-## How I work a case
-
-```
-   sample in hand
-        │
-        ▼
-   hash + VT check ──── 64/72 engines flag it, now what
-        │
-        ▼
-   static triage ────── PEStudio: entropy, imports, compiler timestamp
-        │
-        ▼
-   dynamic detonation ── isolated VM, Regshot + FakeNet-NG + Wireshark
-        │
-        ▼
-   disassembly ──────── Ghidra, when the sample stops answering questions
-        │
-        ▼
-   IOC extraction ────── map to MITRE ATT&CK, write it up so someone
-                          else doesn't have to start from zero
-```
-
----
-
-## Case log
-
-| Target | Finding | Stack |
+| detection & forensics | reverse engineering | build |
 |---|---|---|
-| **Zeus Banking Trojan** | Fake Flash-update dropper, `SetWindowsHookExA` keylogging, C2 beaconing over TLS 1.2 on 443 | Ghidra · PEStudio · FakeNet-NG |
-| **WannaCry** | Detonated live in a monitored VM; 6 techniques mapped, from `T1486` (encryption) to `T1490` (recovery inhibition) | pfSense · Suricata · Wazuh · Sysmon |
-| **SOC alert backlog** | Root cause: no automation layer. SSH brute-force alerts now hit Slack in real time instead of a dashboard nobody's watching | Python · n8n · Docker |
-| **Disk & memory images** | Reconstructed an incident timeline from a compromised host for NEC Pakistan | Autopsy · Volatility · FTK Imager |
+| Wazuh, Suricata, pfSense, Sysmon, Autopsy | Ghidra, PEStudio, FakeNet-NG, Wireshark | Python, Docker, Kubernetes, LaTeX |
 
----
+`MITRE ATT&CK` &nbsp;`NIST SP 800-61`
 
-## Toolbelt
+<br>
 
-**Detection & response** Wazuh · Suricata · pfSense · Sysmon
-**Reverse engineering** Ghidra · PEStudio · FakeNet-NG · Regshot
-**Forensics** Autopsy · Volatility · FTK Imager
-**Frameworks** MITRE ATT&CK · NIST SP 800-61
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=default&hide_border=true&hide_title=true&text_color=333&icon_color=6E7681&title_color=333" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&text_color=333&title_color=333&langs_count=6" height="150"/>
+</div>
 
----
+<br>
 
-## Repos worth opening
-
-- **Sentinel IDS** — a rule-based expert system where every alert comes
-  with its own derivation trace, back to the raw observation that
-  triggered it. Built because "trust me, it's malicious" isn't a finding.
-- **Epidemic Grid** — MPI + OpenMP distributed simulation with a live
-  dashboard. The one repo here where nothing is trying to breach anything.
-- **Wazuh × n8n pipeline** — the automation layer from the case log above,
-  in full.
-
----
-
-## Activity
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=EshaKhan-ek&show_icons=true&hide_border=true&theme=default&hide_title=true" />
-
----
-
-<sub>All samples analyzed in isolated lab environments. No production systems were harmed in the making of this profile.</sub>
+<div align="center">
+Islamabad, Pakistan · open to remote SOC / DFIR work
+<br>
+<a href="https://www.linkedin.com/in/eshaakhan">linkedin.com/in/eshaakhan</a>
+</div>
