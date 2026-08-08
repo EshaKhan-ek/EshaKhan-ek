@@ -24,9 +24,9 @@ that I'm building PalmNex, a palm-vein biometric payment system, as CTO.
 
 <br>
 
-| detection & forensics | reverse engineering | build |
-|---|---|---|
-| Wazuh, Suricata, pfSense, Sysmon, Autopsy | Ghidra, PEStudio, FakeNet-NG, Wireshark | Python, Docker, Kubernetes, LaTeX |
+**detection & forensics** — Wazuh, Suricata, pfSense, Sysmon, Autopsy
+**reverse engineering** — Ghidra, PEStudio, FakeNet-NG, Wireshark
+**build** — Python, Docker, Kubernetes, LaTeX
 
 `MITRE ATT&CK` &nbsp;`NIST SP 800-61`
 
