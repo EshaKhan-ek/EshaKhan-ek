@@ -18,7 +18,7 @@ works, and reconstructing what happened on a disk after the fact.
 [nec]          disk & memory forensics — autopsy, volatility, chain of custody
 [nstp]         hybrid quantum-classical neural net for intrusion detection
 [fyp]          same idea, deeper — CICIDS2017 / CIC-DDoS2019, in progress
-[palmnex]      cto — nir palm-vein auth, cashless campus payments
+[securevault]  lead dev — fastapi banking microservices, C4 architecture
 ```
 
 <br>
